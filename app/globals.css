@@ -79,6 +79,12 @@ body {
   cursor: image-set(url(/cursors/next-sasw.png) 1x, url(/cursors/next-sasw@2x.png) 2x) 16 16, pointer;
 }
 
+.logo-cursor-next-geekdom {
+  cursor: url(/cursors/next-geekdom.png) 16 16, pointer;
+  cursor: -webkit-image-set(url(/cursors/next-geekdom.png) 1x, url(/cursors/next-geekdom@2x.png) 2x) 16 16, pointer;
+  cursor: image-set(url(/cursors/next-geekdom.png) 1x, url(/cursors/next-geekdom@2x.png) 2x) 16 16, pointer;
+}
+
 .logo-cursor-next-angels {
   cursor: url(/cursors/next-angels.png) 16 16, pointer;
   cursor: -webkit-image-set(url(/cursors/next-angels.png) 1x, url(/cursors/next-angels@2x.png) 2x) 16 16, pointer;
@@ -219,25 +225,6 @@ body {
     transparent 70%
   );
   filter: blur(24px);
-}
-
-/* Physics text — interactive typography */
-.physics-letter {
-  position: absolute;
-  top: 0;
-  left: 0;
-  color: var(--foreground);
-  opacity: 0.4;
-  white-space: pre;
-  will-change: transform;
-  user-select: none;
-  cursor: grab;
-  touch-action: none;
-}
-
-.physics-dragging {
-  color: var(--rose);
-  cursor: grabbing;
 }
 
 /* Print defaults — affects /resume Save as PDF */

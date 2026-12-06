@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
@@ -6,6 +7,7 @@ import {
   getProject,
   type StackLayer,
 } from '@/lib/projects';
+import MediaLoop from '@/app/components/media-loop';
 
 export const dynamicParams = false;
 
@@ -28,6 +30,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const project = getProject(slug);
   if (!project) return {};
   return { title: project.title, description: project.summary };
+}
+
+function BuiltList({ items }: { items: string[] }) {
+  return (
+    <ul className="flex flex-col gap-2">
+      {items.map((item) => (
+        <li key={item} className="flex gap-3">
+          <span className="text-nav shrink-0">–</span>
+          <span className="text-pretty">{item}</span>
+        </li>
+      ))}
+    </ul>
+  );
 }
 
 function listInProse(items: string[]) {
@@ -101,15 +116,95 @@ export default async function ProjectPage({ params }: Props) {
           ))}
         </div>
 
+        {project.photo && (
+          <figure className="mt-10">
+            <div className="relative aspect-4/3 border border-border bg-surface overflow-hidden">
+              <Image
+                src={project.photo.src}
+                alt={project.photo.alt}
+                fill
+                sizes="(min-width: 640px) 600px, 100vw"
+                className="object-cover"
+                style={{ objectPosition: project.photo.position }}
+              />
+            </div>
+            <figcaption className="text-[13px] text-nav mt-2 text-pretty">
+              {project.photo.caption}
+            </figcaption>
+          </figure>
+        )}
+
         <h2 className="font-pixel text-xl tracking-tight mt-12 mb-3">What I built</h2>
-        <ul className="flex flex-col gap-2">
-          {project.built.map((item) => (
-            <li key={item} className="flex gap-3">
-              <span className="text-nav shrink-0">–</span>
-              <span className="text-pretty">{item}</span>
-            </li>
-          ))}
-        </ul>
+        {project.builtLead && (
+          <p className="text-pretty mb-5">{project.builtLead}</p>
+        )}
+        {project.built.every((b): b is string => typeof b === 'string') ? (
+          <BuiltList items={project.built} />
+        ) : (
+          <div className="flex flex-col gap-5">
+            {project.built.map((group) =>
+              typeof group === 'string' ? null : (
+                <section key={group.label}>
+                  <h3 className="text-[13px] text-nav mb-1.5">{group.label}</h3>
+                  <BuiltList items={group.items} />
+                </section>
+              ),
+            )}
+          </div>
+        )}
+
+        {project.media && (
+          <section id="on-air" aria-labelledby="on-air-heading" className="scroll-mt-10">
+            <h2 id="on-air-heading" className="font-pixel text-xl tracking-tight mt-12 mb-5">
+              On air
+            </h2>
+            <div className="flex flex-col gap-10">
+              {project.media.map((m) => (
+                <article key={m.title}>
+                  <MediaLoop
+                    video={m.video}
+                    poster={m.poster}
+                    alt={m.alt}
+                    width={m.width}
+                    height={m.height}
+                  />
+                  <h3 className="font-semibold mt-4">
+                    {m.title}
+                    <span className="font-normal text-[13px] text-nav"> · {m.kind}</span>
+                  </h3>
+                  <p className="text-pretty mt-1.5">{m.body}</p>
+                  <p className="flex flex-wrap gap-x-4 mt-2 text-sm">
+                    {m.links.map((l) => (
+                      <a
+                        key={l.url}
+                        href={l.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-link"
+                      >
+                        {l.label}
+                      </a>
+                    ))}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {project.decisions && (
+          <>
+            <h2 className="font-pixel text-xl tracking-tight mt-12 mb-3">Decisions</h2>
+            <dl className="border-t border-border">
+              {project.decisions.map((d) => (
+                <div key={d.title} className="py-3 border-b border-border">
+                  <dt className="font-semibold">{d.title}</dt>
+                  <dd className="text-pretty mt-1">{d.body}</dd>
+                </div>
+              ))}
+            </dl>
+          </>
+        )}
 
         <h2 className="font-pixel text-xl tracking-tight mt-12 mb-3">One source</h2>
         <p className="text-pretty">

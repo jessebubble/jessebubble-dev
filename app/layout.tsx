@@ -16,13 +16,15 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "jessebubble — Developer Portfolio",
-    template: "%s | jessebubble",
+    default: "Jesse Hernandez — Full-Stack Engineer, San Antonio",
+    template: "%s | Jesse Hernandez",
   },
   description:
-    "Jesse Hernandez (jessebubble), a full-stack software engineer in San Antonio, TX. Ships production Next.js apps and AI workflows on Vercel. Founder of DEVSA.",
+    "Jesse Hernandez (jessebubble), a full-stack engineer in San Antonio, TX, building the platforms the city's tech community runs on. Founder of DEVSA. Open to full-time roles and contract work.",
   keywords: [
     "jessebubble",
+    "Jesse Hernandez",
+    "DEVSA",
     "developer",
     "portfolio",
     "San Antonio",
@@ -34,22 +36,22 @@ export const metadata: Metadata = {
     "React",
     "Next.js",
   ],
-  authors: [{ name: "jessebubble", url: siteUrl }],
+  authors: [{ name: "Jesse Hernandez", url: siteUrl }],
   creator: "jessebubble",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: siteUrl,
     siteName: "jessebubble",
-    title: "jessebubble — Developer Portfolio",
+    title: "Jesse Hernandez — Full-Stack Engineer, San Antonio",
     description:
-      "Jesse Hernandez (jessebubble), a full-stack software engineer in San Antonio, TX. Ships production Next.js apps and AI workflows on Vercel. Founder of DEVSA.",
+      "Jesse Hernandez (jessebubble), a full-stack engineer in San Antonio, TX, building the platforms the city's tech community runs on. Founder of DEVSA. Open to full-time roles and contract work.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "jessebubble — Developer Portfolio",
+    title: "Jesse Hernandez — Full-Stack Engineer, San Antonio",
     description:
-      "Jesse Hernandez (jessebubble), a full-stack software engineer in San Antonio, TX. Ships production Next.js apps and AI workflows on Vercel. Founder of DEVSA.",
+      "Jesse Hernandez (jessebubble), a full-stack engineer in San Antonio, TX, building the platforms the city's tech community runs on. Founder of DEVSA. Open to full-time roles and contract work.",
     creator: "@jessebubble",
   },
   robots: {

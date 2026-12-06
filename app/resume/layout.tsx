@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Resume — Jesse Hernandez',
+  title: { absolute: 'Resume — Jesse Hernandez' },
   description:
     'Resume for Jesse Hernandez (jessebubble), full-stack software engineer in San Antonio, TX.',
 };

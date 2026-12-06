@@ -11,10 +11,10 @@ const EXPERIENCE: Experience[] = [
     dates: '2026 – Present',
     location: 'San Antonio, TX',
     bullets: [
-      'Partnered with Geekdom’s team to design and ship the San Antonio Startup + Tech Week 2026 platform on Next.js and Vercel: public site, staff admin, transactional check-in, and custom branded screens for the in-room TVs.',
-      'Designed the event’s visual identity and design system (color-coded tracks, WCAG-checked color tokens, a WebGL hero with a reduced-motion fallback) and built in SEO: structured data, OG images, a sitemap, and llms.txt.',
+      'Built Geekdom’s membership platform: an apply-first flow where the Stripe webhook, not the redirect, creates the member; a member portal with passwordless sign-in and transactional room booking; a staff admin.',
+      'Designed and shipped Startup + Tech Week 2026 with Geekdom’s team: the visual identity, public site, staff admin, check-in that safely replays when venue wifi drops, and branded screens for the in-room TVs.',
     ],
-    links: ['sasw.co', 'github.com/sasw-geekdom/next-sasw'],
+    links: ['geekdom.com', 'sasw.co', 'github.com/sasw-geekdom/next-sasw'],
   },
   {
     title: '434 MEDIA',
@@ -22,9 +22,8 @@ const EXPERIENCE: Experience[] = [
     dates: 'Jan 2025 – 2026',
     location: 'San Antonio, TX',
     bullets: [
-      'Built the Alamo Ventures member portal and deal room (140+ accredited investors, $7M+ deployed): invite-only auth, Stripe dues with autopay and webhooks, and an AI SDK pipeline where Claude curates portfolio news into a weekly digest.',
-      'Built the agency’s go-to-market systems: a CRM, outreach sequences, and nine scheduled data-sync jobs.',
-      'Automated sales prospecting with AI: an AI SDK tool call turns plain-English requests into validated Apollo searches, with per-user credit budgets checked before every paid API call.',
+      'Built the Alamo Ventures member portal (140+ investors, $7M+ deployed): invite-only auth, Stripe dues with an idempotent webhook, Claude-curated portfolio news, and a founder intake behind a flag.',
+      'Built the agency’s go-to-market systems: a CRM, outreach sequences, nine scheduled data-sync jobs, and AI prospecting where a tool call turns plain-English requests into validated Apollo searches within per-user credit budgets.',
       'Led 9 City of San Antonio ambassador interns across three teams for 8 weeks: a sandbox build, a security audit of it, and sales funnel research that fed the agency’s CRM.',
     ],
     links: ['434media.com', 'jessebubble.dev/work/next-angels'],
@@ -35,9 +34,10 @@ const EXPERIENCE: Experience[] = [
     dates: 'Mar 2024 – Present',
     location: 'San Antonio, TX',
     bullets: [
-      'Founded and lead a 501(c)(3) that serves as community infrastructure for San Antonio tech: one calendar and public directory for 25 tech groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four DEVSA-led conferences.',
-      'Built and open-sourced the platform on Next.js and Firebase: role-based admin, RSVPs with confirmation email, ICS and contract-tested JSON calendar feeds, a weekly Discord digest, and a Stripe + Printify shop.',
-      'Co-hosted Zero to Agent with Vercel, a pop-up on building AI agents. For SA Startup + Tech Week 2026, activated 13 events, ran the Give-a-LOT computer donation drive with learnOPENtech, and put 7 speakers on the main stage at Texas Public Radio.',
+      'Founded and lead a 501(c)(3) that connects the people building San Antonio tech: 25 community groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences.',
+      'Built and open-sourced the platform on Next.js and Firebase, with no stored keys (Vercel OIDC): organizer and admin roles, RSVPs with reminders, contract-tested calendar feeds, Discord automation, and Stripe donations.',
+      'Launched and co-host DEVSA TV on TVSA, San Antonio’s public access channel (Spectrum, Grande, AT&T, from Dec 2026), and DEVSA FM, an open-source ASCII lofi livestream anyone can add a scene to.',
+      'Co-hosted Zero to Agent with Vercel. For SA Startup + Tech Week 2026, ran the tech track, activated 13 events, held the Give-a-LOT computer drive with learnOPENtech, and put 7 speakers on the main stage at Texas Public Radio.',
     ],
     links: ['devsa.community', 'github.com/devsanantonio/next-devsa'],
   },
@@ -47,7 +47,7 @@ const EXPERIENCE: Experience[] = [
     dates: 'May 2023 – Nov 2023',
     location: 'San Antonio, TX',
     bullets: [
-      'Taught HTML, CSS, JavaScript, React, and Node to career-changing students, designing exercises and giving hands-on guidance as they built their first full-stack projects.',
+      'Taught HTML, CSS, JavaScript, React, and Node to career changers and guided their first full-stack projects.',
     ],
     links: [],
   },
@@ -77,7 +77,7 @@ const SKILLS: Skill[] = [
 ];
 
 const SUMMARY =
-  'Full-stack software engineer who ships production Next.js apps for real users on Vercel: public sites, internal tools, APIs, payments, and AI workflows built with the AI SDK and Claude. Works side by side with client teams and develops with Claude Code. Founder of DEVSA, San Antonio’s developer community nonprofit, hosting events and putting local developers on stage.';
+  'Full-stack software engineer who works inside client organizations from discovery to handoff, shipping production Next.js apps on Vercel: public sites, internal tools, APIs, payments, and AI workflows built with the AI SDK and Claude. Develops with Claude Code. Founder of DEVSA, a nonprofit that connects the people building San Antonio tech.';
 
 export default function ResumePage() {
   return (

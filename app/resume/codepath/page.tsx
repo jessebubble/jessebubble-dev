@@ -8,7 +8,7 @@ import {
 // Tailored for CodePath's Mentor, Claude Corps role. Unlinked and kept out of
 // search results; open it directly to print the PDF.
 export const metadata: Metadata = {
-  title: 'Resume — Jesse Hernandez (CodePath)',
+  title: { absolute: 'Resume — Jesse Hernandez (CodePath)' },
   robots: { index: false, follow: false },
 };
 
@@ -19,9 +19,10 @@ const EXPERIENCE: Experience[] = [
     dates: 'Mar 2024 – Present',
     location: 'San Antonio, TX',
     bullets: [
-      'Founded and lead a 501(c)(3) that serves as community infrastructure for San Antonio tech: one calendar and public directory for 25 tech groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four DEVSA-led conferences.',
+      'Founded and lead a 501(c)(3) that connects the people building San Antonio tech: 25 community groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences.',
       'Brought 25 independent groups onto one shared calendar and organizer portal, so each group publishes its own events and manages RSVPs in one place.',
-      'Co-hosted Zero to Agent with Vercel, a pop-up on building AI agents. For SA Startup + Tech Week 2026, activated 13 events, ran the Give-a-LOT computer donation drive with learnOPENtech, and put 7 local speakers on the main stage at Texas Public Radio.',
+      'Launched and co-host DEVSA TV on TVSA, San Antonio’s public access channel, pairing a community spotlight with a featured talk each episode, and DEVSA FM, an open-source livestream where anyone can contribute a scene.',
+      'Co-hosted Zero to Agent with Vercel. For SA Startup + Tech Week 2026, ran the tech track, activated 13 events, held the Give-a-LOT computer drive with learnOPENtech, and put 7 local speakers on the main stage at Texas Public Radio.',
     ],
     links: ['devsa.community', 'github.com/devsanantonio/next-devsa'],
   },
@@ -31,9 +32,9 @@ const EXPERIENCE: Experience[] = [
     dates: '2026 – Present',
     location: 'San Antonio, TX',
     bullets: [
-      'Partnered with Geekdom’s team to design and ship the San Antonio Startup + Tech Week 2026 platform: public site, staff admin, transactional check-in, and custom branded screens for the in-room TVs.',
+      'Partnered with Geekdom’s team to design and ship the San Antonio Startup + Tech Week 2026 platform, then Geekdom’s membership platform: applications, Stripe billing, a member portal, and a staff admin.',
     ],
-    links: ['sasw.co'],
+    links: ['sasw.co', 'geekdom.com'],
   },
   {
     title: '434 MEDIA',
@@ -54,7 +55,7 @@ const EXPERIENCE: Experience[] = [
     dates: 'May 2023 – Nov 2023',
     location: 'San Antonio, TX',
     bullets: [
-      'Taught HTML, CSS, JavaScript, React, and Node to career-changing students, designing exercises and giving hands-on guidance as they built their first full-stack projects.',
+      'Taught HTML, CSS, JavaScript, React, and Node to career changers and guided their first full-stack projects.',
     ],
     links: [],
   },

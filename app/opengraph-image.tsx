@@ -2,7 +2,7 @@ import { ImageResponse } from 'next/og';
 import { readFileSync } from 'fs';
 import { join } from 'path';
 
-export const alt = 'jessebubble — Developer Portfolio';
+export const alt = 'Jesse Hernandez — Full-Stack Engineer, San Antonio';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -134,7 +134,7 @@ export default async function Image() {
               maxWidth: 720,
             }}
           >
-            Full-stack software engineer · San Antonio, TX
+            Jesse Hernandez · Full-stack engineer · San Antonio, TX
           </div>
         </div>
       </div>
