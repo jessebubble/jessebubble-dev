@@ -34,7 +34,7 @@ const EXPERIENCE: Experience[] = [
     dates: 'Mar 2024 – Present',
     location: 'San Antonio, TX',
     bullets: [
-      'Founded and lead a 501(c)(3) that connects the people building San Antonio tech: 25 community groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences.',
+      'Founded and lead a 501(c)(3) connecting San Antonio’s learners and builders with 30 tech groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences a year.',
       'Built and open-sourced the platform on Next.js and Firebase, with no stored keys (Vercel OIDC): organizer and admin roles, RSVPs with reminders, contract-tested calendar feeds, Discord automation, and Stripe donations.',
       'Launched and co-host DEVSA TV on TVSA, San Antonio’s public access channel (Spectrum, Grande, AT&T, from Dec 2026), and DEVSA FM, an open-source ASCII lofi livestream anyone can add a scene to.',
       'Co-hosted Zero to Agent with Vercel. For SA Startup + Tech Week 2026, ran the tech track, activated 13 events, held the Give-a-LOT computer drive with learnOPENtech, and put 7 speakers on the main stage at Texas Public Radio.',
@@ -77,7 +77,7 @@ const SKILLS: Skill[] = [
 ];
 
 const SUMMARY =
-  'Full-stack software engineer who works inside client organizations from discovery to handoff, shipping production Next.js apps on Vercel: public sites, internal tools, APIs, payments, and AI workflows built with the AI SDK and Claude. Develops with Claude Code. Founder of DEVSA, a nonprofit that connects the people building San Antonio tech.';
+  'Full-stack software engineer who works inside client organizations from discovery to handoff, shipping production Next.js apps on Vercel: public sites, internal tools, APIs, payments, and AI workflows built with the AI SDK and Claude. Develops with Claude Code. Founder of DEVSA, community infrastructure for San Antonio’s learners and builders.';
 
 export default function ResumePage() {
   return (

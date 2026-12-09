@@ -44,7 +44,7 @@ const EXPERIENCE: Experience[] = [
     dates: 'Mar 2024 – Present',
     location: 'San Antonio, TX',
     bullets: [
-      'Technical founder of a 501(c)(3) that connects the people building San Antonio tech: 25 community groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences.',
+      'Technical founder of a 501(c)(3) connecting San Antonio’s learners and builders with 30 tech groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences a year.',
       'Migrated the community calendar off Luma onto a Next.js platform I built and open-sourced (600+ events since 2024): organizer roles, contract-tested calendar feeds, and no stored keys via Vercel OIDC.',
       'Host events that put local developers on stage, and on public access TV with DEVSA TV. Co-hosted Zero to Agent with Vercel, and ran the SA Startup + Tech Week 2026 tech track.',
     ],
@@ -82,7 +82,7 @@ const SKILLS: Skill[] = [
 ];
 
 const SUMMARY =
-  'Full-stack engineer who works inside client organizations from technical discovery to shipped TypeScript and handoff. Builds production Next.js apps on Vercel with the App Router and Server Components, and production AI workflows with the AI SDK and Claude. Technical founder of DEVSA, a nonprofit that connects the people building San Antonio tech.';
+  'Full-stack engineer who works inside client organizations from technical discovery to shipped TypeScript and handoff. Builds production Next.js apps on Vercel with the App Router and Server Components, and production AI workflows with the AI SDK and Claude. Technical founder of DEVSA, community infrastructure for San Antonio’s learners and builders.';
 
 export default function FdeResumePage() {
   return (

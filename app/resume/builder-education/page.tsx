@@ -21,7 +21,7 @@ const EXPERIENCE: Experience[] = [
     dates: 'Mar 2024 – Present',
     location: 'San Antonio, TX',
     bullets: [
-      'Founded and lead a 501(c)(3) that connects the people building San Antonio tech: 25 community groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences.',
+      'Founded and lead a 501(c)(3) connecting San Antonio’s learners and builders with 30 tech groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences a year.',
       'Launched and co-host DEVSA TV on public access TV, pairing a community spotlight with a featured talk each episode, and DEVSA FM, an open-source livestream with a starter scene and guide so anyone can contribute.',
       'Built and open-sourced DEVSA’s platform (600+ events since 2024) and localhost, a reusable starter for building on San Antonio’s open data.',
       'Co-hosted Zero to Agent with Vercel, a pop-up on building AI agents. Ran the SA Startup + Tech Week 2026 tech track and put 7 local speakers on the main stage.',
@@ -81,7 +81,7 @@ const SKILLS: Skill[] = [
 ];
 
 const SUMMARY =
-  'Software engineer and technical educator who builds with AI and teaches others to do the same. Ships production apps and AI workflows on Next.js and Vercel, taught web development to career changers, and founded DEVSA, a nonprofit that connects the people building San Antonio tech through events, conferences, and a show on public access TV.';
+  'Software engineer and technical educator who builds with AI and teaches others to do the same. Ships production apps and AI workflows on Next.js and Vercel, taught web development to career changers, and founded DEVSA, a nonprofit connecting San Antonio’s learners and builders through events, conferences, and a show on public access TV.';
 
 export default function BuilderEducationResumePage() {
   return (

@@ -167,7 +167,7 @@ export const PROJECTS: Project[] = [
     tag: 'Nonprofit & Platform',
     byline: 'Founder · since 2024',
     summary:
-      'A nonprofit that connects the people building San Antonio tech: 25 community groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, four conferences, and a show on public access TV.',
+      'Community infrastructure for San Antonio’s learners and builders: 30 tech groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, four conferences a year, and a show on public access TV.',
     surfaces: [
       'community site',
       'organizer admin',

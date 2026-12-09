@@ -19,8 +19,8 @@ const EXPERIENCE: Experience[] = [
     dates: 'Mar 2024 – Present',
     location: 'San Antonio, TX',
     bullets: [
-      'Founded and lead a 501(c)(3) that connects the people building San Antonio tech: 25 community groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences.',
-      'Brought 25 independent groups onto one shared calendar and organizer portal, so each group publishes its own events and manages RSVPs in one place.',
+      'Founded and lead a 501(c)(3) connecting San Antonio’s learners and builders with 30 tech groups, 16 partners including Geekdom, Tech Bloc, UTSA, and the PyTexas Foundation, and four conferences a year.',
+      'Brought 30 independent groups onto one shared calendar and organizer portal, so each group publishes its own events and manages RSVPs in one place.',
       'Launched and co-host DEVSA TV on TVSA, San Antonio’s public access channel, pairing a community spotlight with a featured talk each episode, and DEVSA FM, an open-source livestream where anyone can contribute a scene.',
       'Co-hosted Zero to Agent with Vercel. For SA Startup + Tech Week 2026, ran the tech track, activated 13 events, held the Give-a-LOT computer drive with learnOPENtech, and put 7 local speakers on the main stage at Texas Public Radio.',
     ],

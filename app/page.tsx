@@ -84,9 +84,10 @@ export default function Home() {
             <p className="text-pretty">
               Full-stack engineer in San Antonio. I work inside the
               organizations I build for, from discovery to handoff, with
-              Next.js, Vercel, and Claude Code. I also founded <ProjectLink slug="devsa" />, a
-              nonprofit that connects the people building San Antonio tech: 25
-              community groups, four conferences, and{' '}
+              Next.js, Vercel, and Claude Code. I also founded <ProjectLink slug="devsa" />,
+              community infrastructure for San Antonio&apos;s learners and
+              builders: 30 tech groups,
+              four conferences a year, and{' '}
               <Link href="/work/devsa#on-air" className="text-link">
                 a show on public access TV
               </Link>

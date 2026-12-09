@@ -44,7 +44,7 @@ const EXPERIENCE: Experience[] = [
     dates: 'Mar 2024 – Present',
     location: 'San Antonio, TX',
     bullets: [
-      'Founded and lead a 501(c)(3) that connects the people building San Antonio tech: 25 community groups, 16 partners, and four conferences.',
+      'Founded and lead a 501(c)(3) connecting San Antonio’s learners and builders with 30 tech groups, 16 partners, and four conferences a year.',
       'Designed and built devsa.community, open source: one page frame where each conference gets its own sub-brand, Geist Pixel type, and share images for every page. Launched DEVSA TV on public access TV and DEVSA FM, an ASCII livestream drawn on canvas.',
     ],
     links: ['devsa.community', 'github.com/devsanantonio/next-devsa'],
@@ -81,7 +81,7 @@ const SKILLS: Skill[] = [
 ];
 
 const SUMMARY =
-  'Full-stack engineer who designs and builds interactive web experiences: visual identities, design systems, launch-ready sites, and the WebGL and motion work that make them feel alive, shipped on Next.js and Vercel. Builds the platform underneath too, from auth and payments to AI workflows. Founder of DEVSA, a nonprofit that connects the people building San Antonio tech.';
+  'Full-stack engineer who designs and builds interactive web experiences: visual identities, design systems, launch-ready sites, and the WebGL and motion work that make them feel alive, shipped on Next.js and Vercel. Builds the platform underneath too, from auth and payments to AI workflows. Founder of DEVSA, community infrastructure for San Antonio’s learners and builders.';
 
 export default function DesignResumePage() {
   return (
